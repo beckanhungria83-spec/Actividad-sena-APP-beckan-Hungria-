@@ -1,0 +1,59 @@
+<!-- instructor.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SenaApp — Perfil del instructor</title>
+  <link rel="stylesheet" href="css/estilo_index.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .instructor-hero { background: var(--fondo); padding: 60px 5%; }
+    .instructor-card { display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: start; max-width: 900px; }
+    .instructor-avatar { width: 140px; height: 140px; border-radius: 50%; background: linear-gradient(135deg, var(--azul), var(--verde)); display: flex; align-items: center; justify-content: center; font-size: 3.5rem; flex-shrink: 0; }
+    .instructor-nombre { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+    .instructor-cargo  { color: var(--azul); font-weight: 500; margin-bottom: 12px; }
+    .instructor-stats  { display: flex; gap: 32px; margin: 20px 0; }
+    .stat-item { text-align: center; }
+    .stat-num  { font-size: 1.4rem; font-weight: 700; color: var(--azul); }
+    .stat-label{ font-size: 0.78rem; color: var(--gris); }
+    .instructor-bio { padding: 60px 5%; }
+    .instructor-bio h2 { font-size: 1.4rem; font-weight: 700; margin-bottom: 16px; }
+    .instructor-bio p  { color: var(--gris); line-height: 1.8; margin-bottom: 16px; max-width: 700px; }
+    @media (max-width: 600px) { .instructor-card { grid-template-columns: 1fr; } .instructor-stats { flex-wrap: wrap; gap: 16px; } }
+  </style>
+</head>
+<body>
+
+  <section class="instructor-hero">
+    <div class="instructor-card container">
+      <div class="instructor-avatar">👨‍🏫</div>
+      <div>
+        <h1 class="instructor-nombre">Franco Reina</h1>
+        <p class="instructor-cargo">Instructor Senior — SENA CTPI</p>
+        <div class="curso-estrellas" style="color:#FFC107; font-weight:600;">★★★★★ 4.9</div>
+        <div class="instructor-stats">
+          <div class="stat-item"><p class="stat-num">3.500+</p><p class="stat-label">Estudiantes</p></div>
+          <div class="stat-item"><p class="stat-num">12</p><p class="stat-label">Cursos</p></div>
+          <div class="stat-item"><p class="stat-num">8</p><p class="stat-label">Años experiencia</p></div>
+          <div class="stat-item"><p class="stat-num">98%</p><p class="stat-label">Satisfacción</p></div>
+        </div>
+        <a href="cursos.html" class="btn btn-primary">Ver sus cursos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="instructor-bio">
+    <div class="container">
+      <h2>Acerca del instructor</h2>
+      <p>Franco Reina es instructor del Centro de Teleinformática y Producción Industrial del SENA Regional Cauca, con más de 8 años de experiencia formando profesionales en desarrollo web, programación y tecnologías de la información.</p>
+      <p>Especialista en tecnologías frontend modernas como HTML5, CSS3, JavaScript, Flexbox y CSS Grid. Ha formado a más de 3.500 estudiantes en la plataforma SenaApp y es apasionado por el diseño responsivo y la accesibilidad web.</p>
+      <p>Sus cursos destacan por la claridad en la explicación de conceptos técnicos complejos, combinando teoría y práctica con proyectos reales publicados en GitHub Pages.</p>
+    </div>
+  </section>
+
+  <script src="js/components.js"></script>
+</body>
+</html>

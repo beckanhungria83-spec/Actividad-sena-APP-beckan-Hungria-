@@ -1,0 +1,63 @@
+<!-- resumen.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SenaApp — Resumen del curso</title>
+  <link rel="stylesheet" href="css/estilo_index.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .resumen-hero { padding: 60px 5%; background: var(--azul-noche); color: var(--blanco); }
+    .resumen-hero h1 { font-size: 2rem; font-weight: 700; margin-bottom: 12px; color: var(--blanco); }
+    .resumen-hero p  { color: #8A9BB0; max-width: 600px; }
+    .resumen-hero .curso-estrellas { color: #FFC107; margin: 16px 0 8px; font-weight: 600; }
+    .resumen-body { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; padding: 60px 5%; }
+    .resumen-temario h2 { font-size: 1.4rem; font-weight: 700; margin-bottom: 20px; }
+    .temario-item { border: 1px solid var(--borde); border-radius: var(--radio); padding: 16px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+    .temario-item span { color: var(--gris); font-size: 0.85rem; }
+    .precio-card { background: var(--blanco); border: 1px solid var(--borde); border-radius: var(--radio-lg); padding: 24px; box-shadow: var(--sombra); position: sticky; top: 80px; text-align: center; }
+    .precio-card .precio-actual { font-size: 2rem; font-weight: 700; margin-bottom: 16px; }
+    .precio-card .btn { width: 100%; text-align: center; margin-bottom: 10px; }
+    @media (max-width: 768px) { .resumen-body { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <section class="resumen-hero">
+    <div class="container">
+      <h1>Complete Python Bootcamp: Go from zero to hero in Python</h1>
+      <p>Aprende Python como un profesional. Empieza desde lo básico y avanza hasta crear tus propias aplicaciones y juegos.</p>
+      <div class="curso-estrellas">★★★★★ 4.91 <span style="color:#8A9BB0">(1.5k+ reseñas)</span></div>
+      <p style="color:#8A9BB0; font-size:0.85rem;">📋 10 lecciones &nbsp;|&nbsp; ⏱ 3h 25m &nbsp;|&nbsp; Nivel: Todos</p>
+    </div>
+  </section>
+
+  <div class="resumen-body container">
+    <div class="resumen-temario">
+      <h2>Contenido del curso</h2>
+      <div class="temario-item"><p>1. Introducción a Python</p><span>25 min</span></div>
+      <div class="temario-item"><p>2. Variables y tipos de datos</p><span>30 min</span></div>
+      <div class="temario-item"><p>3. Condicionales y bucles</p><span>40 min</span></div>
+      <div class="temario-item"><p>4. Funciones</p><span>35 min</span></div>
+      <div class="temario-item"><p>5. Listas y diccionarios</p><span>30 min</span></div>
+      <div class="temario-item"><p>6. Programación orientada a objetos</p><span>45 min</span></div>
+      <div class="temario-item"><p>7. Módulos y librerías</p><span>25 min</span></div>
+      <div class="temario-item"><p>8. Manejo de errores</p><span>20 min</span></div>
+      <div class="temario-item"><p>9. Proyecto final</p><span>55 min</span></div>
+    </div>
+    <div>
+      <div class="precio-card">
+        <p class="precio-antes" style="color:var(--gris); text-decoration:line-through; font-size:0.9rem;">$114.99</p>
+        <p class="precio-actual">$99.99</p>
+        <a href="cursos.html" class="btn btn-primary">Inscribirse ahora</a>
+        <a href="cursos.html" class="btn" style="border:1px solid var(--borde); width:100%; text-align:center; display:block;">Ver más cursos</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/components.js"></script>
+</body>
+</html>

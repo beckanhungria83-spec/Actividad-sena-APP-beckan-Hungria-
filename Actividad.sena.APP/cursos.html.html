@@ -1,0 +1,77 @@
+<!-- cursos.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SenaApp — Cursos</title>
+  <link rel="stylesheet" href="css/estilo_index.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .pagina-cursos { padding: 60px 5%; background: var(--fondo); min-height: 60vh; }
+    .pagina-cursos h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; }
+    .pagina-cursos p  { color: var(--gris); margin-bottom: 40px; }
+  </style>
+</head>
+<body>
+
+  <section class="pagina-cursos">
+    <h1>Todos los cursos</h1>
+    <p>Explora nuestra biblioteca de más de 3.500 cursos.</p>
+    <div class="cursos-grid">
+
+      <div class="curso-card">
+        <div class="curso-thumb">
+          <span class="curso-badge">Bestseller</span>
+          <div class="curso-estrellas">★★★★★ <span>(1.5k+ reseñas)</span></div>
+        </div>
+        <div class="curso-info">
+          <p class="curso-categoria">CODE</p>
+          <h3 class="curso-nombre">Complete Python Bootcamp</h3>
+          <div class="curso-meta"><span>📋 10 lecciones</span><span>⏱ 3h 25m</span></div>
+          <div class="curso-precio-row">
+            <div><p class="precio-antes">$114.99</p><p class="precio-actual">$99.99</p></div>
+            <a href="resumen.html" class="btn btn-primary">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="curso-card">
+        <div class="curso-thumb verde">
+          <div class="curso-estrellas">★★★★★ <span>(2k+ reseñas)</span></div>
+        </div>
+        <div class="curso-info">
+          <p class="curso-categoria">DISEÑO</p>
+          <h3 class="curso-nombre">Adobe Illustrator for Beginners</h3>
+          <div class="curso-meta"><span>📋 8 lecciones</span><span>⏱ 7h 59m</span></div>
+          <div class="curso-precio-row">
+            <div><p class="precio-antes">$139.99</p><p class="precio-actual">$119.99</p></div>
+            <a href="resumen.html" class="btn btn-primary">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="curso-card">
+        <div class="curso-thumb cyan">
+          <span class="curso-badge featured">Destacado</span>
+          <div class="curso-estrellas">★★★★☆ <span>(4.7k+ reseñas)</span></div>
+        </div>
+        <div class="curso-info">
+          <p class="curso-categoria">CODE</p>
+          <h3 class="curso-nombre">Get started with Vue.js</h3>
+          <div class="curso-meta"><span>📋 25 lecciones</span><span>⏱ 17h 46m</span></div>
+          <div class="curso-precio-row">
+            <div><p class="precio-antes">$189.99</p><p class="precio-actual">$129.99</p></div>
+            <a href="resumen.html" class="btn btn-primary">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="js/components.js"></script>
+</body>
+</html>

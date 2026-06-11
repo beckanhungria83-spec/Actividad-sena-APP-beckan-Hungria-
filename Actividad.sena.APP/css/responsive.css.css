@@ -1,0 +1,58 @@
+/* — BASE MÓVIL — */
+
+/* Navbar: solo logo + hamburger en la misma fila */
+.navbar { padding: 12px 5%; height: auto; }
+
+/* Ocultar nav, buscador y botón en móvil */
+.navbar-nav { display: none; }          /* links ocultos */
+.navbar-cta { display: none; }          /* botón oculto */
+.nav-buscador { display: none; }        /* buscador oculto */
+
+/* Hamburger visible */
+.hamburger {
+  display: block;
+  background: none; border: 1px solid var(--borde);
+  border-radius: var(--radio); padding: 6px 12px;
+  font-size: 1.2rem; cursor: pointer;
+}
+
+/* Menú abierto al hacer clic en hamburger */
+.navbar-nav.abierto {
+  display: flex;
+  flex-direction: column; /* links en columna */
+  width: 100%;
+  padding: 12px 0;
+  border-top: 1px solid var(--borde);
+}
+/* Oculta el ícono de Cursos solo en móvil */
+.nav-link .curso-icono { display: none; }
+
+/* Hero y footer en 1 columna */
+.hero { grid-template-columns: 1fr; padding: 40px 5%; }
+.hero-imagen { display: none; }
+.hero-contenido { padding: 0; }
+.footer-grid { grid-template-columns: 1fr; gap: 24px; }
+.footer-inferior { flex-direction: column; gap: 16px; text-align: center; }
+
+/* — TABLET 768px — */
+@media (min-width: 768px) {
+  .nav-link .curso-icono { display: inline; }
+  .navbar { height: 64px; }
+  .navbar-nav { display: flex; width: auto; }
+  .navbar-cta { display: block; }
+  .nav-buscador { display: flex; }
+  .hamburger { display: none; }
+  .hero { grid-template-columns: 45% 55%; padding: 0 5%; }
+  .hero-imagen { display: flex; }
+  .hero-contenido { padding: 60px 0 60px 40px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-inferior { flex-direction: row; }
+}
+
+/* — DESKTOP 1024px — */
+@media (min-width: 1024px) {
+  .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr 1fr; }
+  .nav-link .curso-icono { display: inline; }
+  .cursos-grid { grid-template-columns: repeat(3, 1fr); }
+  .expertos-grid { grid-template-columns: 1fr 1fr; }
+}
